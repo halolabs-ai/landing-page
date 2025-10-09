@@ -34,7 +34,7 @@ export function Projects() {
     {
       title: "Personal Music",
       description: "Custom-made tracks that match your style — from theme songs to soundtracks.",
-      image: "/placeholder.svg?height=300&width=400",
+      image: "/personal_music.sgv.png?height=300&width=400",
       demoLink: "#",
       githubLink: "#",
     },
