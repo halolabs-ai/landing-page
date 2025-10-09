@@ -41,14 +41,14 @@ export function Projects() {
     {
       title: "Image Website",
       description: "Visual-first websites designed to showcase your art, brand, or portfolio.",
-      image: "/placeholder.svg?height=300&width=400",
+      image: "/website_image.sgv.png?height=300&width=400",
       demoLink: "#",
       githubLink: "#",
     },
     {
       title: "AI News",
       description: "Simple, engaging updates that make AI trends easy to follow.",
-      image: "/placeholder.svg?height=300&width=400",
+      image: "/ai_news.sgv.png?height=300&width=400",
       demoLink: "#",
       githubLink: "#",
     },
