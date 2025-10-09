@@ -58,7 +58,7 @@ export function Navbar() {
             
             <Link href="#testimonials" className="text-white hover:text-primary transition-colors">
               Testimonials
-            </Link>
+            <Link href="https://www.facebook.com/profile.php?id=61581925142079" target="_blank" rel="noopener noreferrer">
             <Button>Contact</Button>
           </div>
 
