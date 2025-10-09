@@ -6,15 +6,17 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Hola Labs Art | Creative Studio for Art, Music, Video & Websites',
-  description: 'Hola Labs Art is a multidisciplinary creative studio. We craft unique art, music, videos, and websites to help brands, creators, and innovators stand out.',
+  description:
+    'Hola Labs Art is a multidisciplinary creative studio. We craft unique art, music, videos, and websites to help brands, creators, and innovators stand out.',
   generator: 'v0.app',
+  openGraph: {
+    images: ['/og-image.png'], // ✅ chỉ thêm cái này
+  },
 }
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <head>
