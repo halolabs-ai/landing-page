@@ -10,7 +10,10 @@ export const metadata: Metadata = {
     'Hola Labs Art is a multidisciplinary creative studio. We craft unique art, music, videos, and websites to help brands, creators, and innovators stand out.',
   generator: 'v0.app',
   openGraph: {
-    images: ['/og-image.png'], // ✅ chỉ thêm cái này
+    images: ['/og-image.png'], // preview khi share
+  },
+  icons: {
+    icon: '/og-image.png', // favicon (browser tab)
   },
 }
 
