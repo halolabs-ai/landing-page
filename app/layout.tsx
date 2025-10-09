@@ -5,8 +5,8 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'Hola Labs Art | Creative Studio for Art, Music, Video & Websites',
+  description: 'Hola Labs Art is a multidisciplinary creative studio. We craft unique art, music, videos, and websites to help brands, creators, and innovators stand out.',
   generator: 'v0.app',
 }
 
