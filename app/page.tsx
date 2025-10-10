@@ -4,6 +4,7 @@ import { Services } from "@/components/services"
 import { Projects } from "@/components/projects"
 import { Testimonials } from "@/components/testimonials"
 import Image from "next/image"
+import Link from "next/link"
 import { Navbar } from "@/components/navbar"
 import { Phone, Mail, MapPin } from "lucide-react"
 
@@ -27,14 +28,26 @@ export default function Home() {
                 size="lg"
                 className="bg-primary hover:bg-primary/90 hover:ring-2 hover:ring-primary hover:ring-offset-2 hover:ring-offset-black transition-all duration-300"
               >
+              <Link
+                  href="https://www.facebook.com/profile.php?id=61581925142079"
+                  target="_blank"
+                  rel="noopener noreferrer"
+              >
                 Contact Me
+                </Link>
               </Button>
               <Button
                 size="lg"
                 variant="outline"
                 className="border-primary text-primary hover:bg-primary hover:text-white"
               >
-                {"See my Profile"}   
+                <Link
+                  href="https://www.linkedin.com/company/hola-labs-art"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                {"See my Profile"} 
+                 </Link>
               </Button>
             </div>
           </div>
