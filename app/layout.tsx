@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     images: ['/og-image.png'], // preview khi share
   },
   icons: {
-    icon: '/og-image.png', // favicon (browser tab)
+    icon: '/icon.png', // favicon (browser tab)
   },
 }
 
