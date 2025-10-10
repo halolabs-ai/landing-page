@@ -130,7 +130,13 @@ export default function Home() {
                   className="bg-card border border-primary/20 rounded-lg p-3 w-full focus:outline-none focus:border-primary"
                 />
                 <Button size="lg" className="w-full">
+                  <Link
+                  href="https://www.facebook.com/profile.php?id=61581925142079"
+                  target="_blank"
+                  rel="noopener noreferrer"
+              >
                   Send Message
+                  </Link>
                 </Button>
               </form>
             </div>
