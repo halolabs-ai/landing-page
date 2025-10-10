@@ -36,7 +36,7 @@ export function Services() {
         <ServiceCard
           icon={<Palette size={24} />}
           title="Music Creator"
-          description="riginal compositions, sound design, audio production"
+          description="Original compositions, sound design, audio production"
         />
         <ServiceCard
           icon={<Globe size={24} />}
