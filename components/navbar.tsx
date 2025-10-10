@@ -91,20 +91,15 @@ export function Navbar() {
                 Works
               </Link>
               <Link
-                href="#skills"
-                className="text-white hover:text-primary transition-colors"
-                onClick={() => setIsOpen(false)}
-              >
-                Skills
-              </Link>
-              <Link
                 href="#testimonials"
                 className="text-white hover:text-primary transition-colors"
                 onClick={() => setIsOpen(false)}
               >
                 Testimonials
               </Link>
+              <Link href="https://www.facebook.com/profile.php?id=61581925142079" target="_blank" rel="noopener noreferrer">
               <Button className="w-full">Contact</Button>
+              </Link>
             </div>
           </div>
         )}
