@@ -19,7 +19,7 @@ export function Navbar() {
           <Link
             href="/"
             className="flex-shrink-0 text-2xl font-bold text-white hover:text-primary transition-colors outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-black rounded-md"
-            onClick={closeMenu}
+            onClick={() => setIsOpen(false)}
           >
             Hola Labs
           </Link>
