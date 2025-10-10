@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { GeistSans } from 'geist/font/sans'
 import { GeistMono } from 'geist/font/mono'
 import { Analytics } from '@vercel/analytics/next'
+import { FirebaseAnalytics } from '@/components/FirebaseAnalytics'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -10,10 +11,10 @@ export const metadata: Metadata = {
     'Hola Labs Art is a multidisciplinary creative studio. We craft unique art, music, videos, and websites to help brands, creators, and innovators stand out.',
   generator: 'v0.app',
   openGraph: {
-    images: ['/og-image.png'], // preview khi share
+    images: ['/og-image.png'],
   },
   icons: {
-    icon: '/icon.png', // favicon (browser tab)
+    icon: '/icon.png',
   },
 }
 
@@ -33,7 +34,8 @@ html {
       </head>
       <body>
         {children}
-        <Analytics />
+        <Analytics /> 
+        <FirebaseAnalytics /> {/* Gắn Firebase Analytics */}
       </body>
     </html>
   )
